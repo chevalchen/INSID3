@@ -1,0 +1,22 @@
+# Local inference artifacts. Keep the curated counts and report figures.
+**/__pycache__/
+*.py[cod]
+*.log
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+**/cache/
+**/snap/
+**/predictions/
+**/part[0-9]*/
+**/fix[0-9]*/
+**/aux[0-9]*/
+**/export*.zip
+**/joined*.zip
+**/joined[0-9]*/
+**/*_preview.png
+EXP-002/batch/episodes.csv
+EXP-002/batch/candidates.csv
