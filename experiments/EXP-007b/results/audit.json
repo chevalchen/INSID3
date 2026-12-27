@@ -1,0 +1,32 @@
+{
+  "pairs": 2500,
+  "configs": 144,
+  "queries": 1192,
+  "classes": 31,
+  "degenerate_episodes": 2,
+  "tau50_mean_K": 55.9044,
+  "tau65_mean_K": 123.2952,
+  "sha256": "69e925e17241a1d290a67123245e759389774241eedf8a21abe606d9e307d61d",
+  "ident_deb80_m20": {
+    "C": 51.60976799428832,
+    "pair_mean": 51.91089667178144
+  },
+  "ident_deb80_rel38": {
+    "C": 50.79503394860496,
+    "pair_mean": 50.985593474125494
+  },
+  "best_non_oracle_C": {
+    "config": "A__qbg05_ww_040__deb80_m12",
+    "C": 52.550616319942826,
+    "pair_mean": 52.75124153246414,
+    "empty": 16
+  },
+  "best_non_oracle_EP": {
+    "config": "A__qbg05_ww_040__deb80_m12",
+    "C": 52.550616319942826,
+    "pair_mean": 52.75124153246414,
+    "empty": 16
+  },
+  "seed": 2072,
+  "draws": 1000
+}
