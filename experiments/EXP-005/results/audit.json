@@ -1,0 +1,35 @@
+{
+  "pairs": 2500,
+  "groups": 40,
+  "queries": 1192,
+  "classes": 31,
+  "sha256": "e208e740e51fbc30154ca41c371fd2bc403c11b4940cc37010cca5e93c9f1824",
+  "best": {
+    "global_raw": "tau85",
+    "fixed": "gain_deep_15",
+    "adaptive": "adapt_rel_0.01",
+    "soft": "gain_deep_15",
+    "support": "gain_deep_15",
+    "raw": "gain_deep_15",
+    "deb": "deb_tau80",
+    "deb_support": "deb_gain_15",
+    "all_methods": "deb_tau80"
+  },
+  "baseline_pixel_checks": 7500,
+  "recounted_masks": 100000,
+  "direct_rows": [
+    0,
+    250,
+    500,
+    750,
+    1000,
+    1250,
+    1500,
+    1750,
+    2000,
+    2250
+  ],
+  "seed": 2005,
+  "bootstrap_queries": 1192,
+  "draws": 1000
+}
