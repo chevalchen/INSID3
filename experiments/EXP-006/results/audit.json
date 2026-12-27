@@ -1,0 +1,42 @@
+{
+  "pairs": 2500,
+  "configs": 156,
+  "queries": 1192,
+  "classes": 31,
+  "degenerate_episodes": 2,
+  "sha256": "028ccbb19aede95ffc9e1a91d22367503096a94feba7f38610675f47b859e343",
+  "best_guard_by_carrier": {
+    "tau60": {
+      "config": "tau60__nn_top5__guard",
+      "C": 42.57986948340098,
+      "pair_mean": 43.62859718109159
+    },
+    "gain_deep_15": {
+      "config": "gain_deep_15__nn_top5__guard",
+      "C": 47.685939982426646,
+      "pair_mean": 47.68149184217416
+    },
+    "deb_tau80": {
+      "config": "deb_tau80__nn_top5__guard",
+      "C": 48.12089778658624,
+      "pair_mean": 48.130484206120684
+    },
+    "patch": {
+      "config": "patch__nn_top5__guard",
+      "C": 48.33338238173068,
+      "pair_mean": 48.1365049257409
+    }
+  },
+  "best_overall_guard": {
+    "config": "patch__nn_top5__guard",
+    "C": 48.33338238173068,
+    "pair_mean": 48.1365049257409
+  },
+  "best_overall_raw": {
+    "config": "patch__nn_top5__raw",
+    "C": 48.33297278315258,
+    "pair_mean": 48.13420026596521
+  },
+  "seed": 2006,
+  "draws": 1000
+}
