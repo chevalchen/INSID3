@@ -1,0 +1,59 @@
+{
+  "folds": {
+    "0": {
+      "n": 2500,
+      "classes": 31,
+      "queries": 1192,
+      "sha256": "e0a832a9f87b41d555f245acf7ea8902861e63aa31657db8baa8f82d94589214",
+      "matches": [
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2499,
+        2500,
+        2500
+      ]
+    },
+    "1": {
+      "n": 959,
+      "classes": 4,
+      "queries": 495,
+      "sha256": "c54a5f5280fb91182101f089786315eb08c4d2d83543d44c37e41c44e0df4cfc",
+      "matches": [
+        959,
+        959,
+        959,
+        959,
+        959,
+        959,
+        959,
+        959,
+        959,
+        959
+      ]
+    },
+    "2": {
+      "n": 2500,
+      "classes": 5,
+      "queries": 1333,
+      "sha256": "0ed18d4385eb7edf1bc2fcbeab169d3ea6a832e931f6d53440ad1f7bf62fb605",
+      "matches": []
+    },
+    "3": {
+      "n": 2500,
+      "classes": 16,
+      "queries": 1061,
+      "sha256": "25d86a75e9413f09764fc5d9c5f1688b1c66257fccc2489b67d312e8c19177e8",
+      "matches": []
+    }
+  },
+  "bootstrap": 1000,
+  "seed": 808,
+  "unique_images": 3523,
+  "pre": 82,
+  "post": 16
+}
