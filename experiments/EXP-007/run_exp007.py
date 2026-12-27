@@ -539,13 +539,19 @@ def main():
 
         assert len(grids) == len(CONFIG_NAMES), (len(grids), len(CONFIG_NAMES))
         grid_stack = torch.stack(grids)  # (156, 64, 64)
-        pred_1024 = (
-            F.interpolate(grid_stack[:, None].float(), size=(1024, 1024), mode="bilinear", align_corners=False)[:, 0]
-            > 0.5
-        )
-        tp = (pred_1024 & gt_1024).sum((1, 2), dtype=torch.int32)
-        fp = (pred_1024 & ~gt_1024).sum((1, 2), dtype=torch.int32)
-        fn = (~pred_1024 & gt_1024).sum((1, 2), dtype=torch.int32)
+        tp_list, fp_list, fn_list = [], [], []
+        for s0 in range(0, len(CONFIG_NAMES), 39):
+            sub_g = grid_stack[s0 : s0 + 39]
+            pred_sub = (
+                F.interpolate(sub_g[:, None].float(), size=(1024, 1024), mode="bilinear", align_corners=False)[:, 0]
+                > 0.5
+            )
+            tp_list.append((pred_sub & gt_1024).sum((1, 2), dtype=torch.int32))
+            fp_list.append((pred_sub & ~gt_1024).sum((1, 2), dtype=torch.int32))
+            fn_list.append((~pred_sub & gt_1024).sum((1, 2), dtype=torch.int32))
+        tp = torch.cat(tp_list)
+        fp = torch.cat(fp_list)
+        fn = torch.cat(fn_list)
         counts = torch.stack([tp, fp, fn], dim=1).cpu().numpy()
 
         tmp = row_path.with_suffix(".tmp")

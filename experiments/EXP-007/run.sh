@@ -8,15 +8,15 @@ GPU1="${GPU1:-1}"
 export PYTHONPATH="${EXP_ROOT}/insid3_deps${PYTHONPATH:+:$PYTHONPATH}"
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=1
 
-# 8 workers: 6 on GPU0 (22 GiB free) + 2 on GPU1 (13.7 GiB free)
+# 8 workers: 4 on GPU0 + 4 on GPU1 (~15 GiB peak per GPU, resumable)
 jobs=()
 for spec in \
   "0 313 $GPU0" \
   "313 626 $GPU0" \
   "626 939 $GPU0" \
   "939 1252 $GPU0" \
-  "1252 1565 $GPU0" \
-  "1565 1875 $GPU0" \
+  "1252 1565 $GPU1" \
+  "1565 1875 $GPU1" \
   "1875 2188 $GPU1" \
   "2188 2500 $GPU1"; do
     read -r lo hi gpu <<< "$spec"

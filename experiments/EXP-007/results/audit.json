@@ -1,0 +1,37 @@
+{
+  "pairs": 2500,
+  "configs": 156,
+  "queries": 1192,
+  "classes": 31,
+  "degenerate_episodes": 2,
+  "exact_cached_tau60": 2500,
+  "exact_cached_deb80": 2500,
+  "sha256": "843a2849be8ee85fc39d16ae46db1a5186be824aaa732e6481f9310f0cfe57af",
+  "ident_tau60": {
+    "C": 45.100748661192846,
+    "pair_mean": 47.26239434587334
+  },
+  "ident_deb80": {
+    "C": 51.60976799428832,
+    "pair_mean": 51.91089667178144
+  },
+  "best_non_oracle": {
+    "config": "tree__deb_tree__K75__E0_ident",
+    "C": 51.81603549440592,
+    "pair_mean": 52.02685894181697,
+    "empty": 21
+  },
+  "best_non_oracle_ep": {
+    "config": "tree__deb_tree__K75__E0_ident",
+    "C": 51.81603549440592,
+    "pair_mean": 52.02685894181697,
+    "empty": 21
+  },
+  "best_patch": {
+    "config": "op__w_within_015_imgc__patch_nn5",
+    "C": 48.84638407021977,
+    "pair_mean": 48.808133245572414
+  },
+  "seed": 2007,
+  "draws": 1000
+}
