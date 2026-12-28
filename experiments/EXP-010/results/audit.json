@@ -1,0 +1,128 @@
+{
+  "selected": "rbf_30_20",
+  "n": 8459,
+  "unique_queries": 3523,
+  "bootstrap": 1000,
+  "seed": 810,
+  "folds": [
+    {
+      "fold": 0,
+      "n": 2500,
+      "queries": 1192,
+      "classes": 31,
+      "support_degenerate": 2,
+      "repeated_exact": [
+        2500,
+        2500,
+        2500
+      ],
+      "min_query_cosine": 1.0,
+      "sha256": "704ba1bfc624e7f3417b77845af9f9b685777a6dc74726fc523b944c0fcfc948"
+    },
+    {
+      "fold": 1,
+      "n": 959,
+      "queries": 495,
+      "classes": 4,
+      "support_degenerate": 0,
+      "repeated_exact": [
+        959,
+        958,
+        958
+      ],
+      "min_query_cosine": null,
+      "sha256": "080b29ee6c5d460bae8ee23ba9fde1ee2fb164c2c64a4115af4038a331788bc1"
+    },
+    {
+      "fold": 2,
+      "n": 2500,
+      "queries": 1333,
+      "classes": 5,
+      "support_degenerate": 0,
+      "repeated_exact": [
+        2500,
+        2500,
+        2500
+      ],
+      "min_query_cosine": null,
+      "sha256": "ce74f904282de107cdd5b40e390821d5c7967e076ec68d18bb4ea87df27f672a"
+    },
+    {
+      "fold": 3,
+      "n": 2500,
+      "queries": 1061,
+      "classes": 16,
+      "support_degenerate": 2,
+      "repeated_exact": [
+        2500,
+        2498,
+        2497
+      ],
+      "min_query_cosine": null,
+      "sha256": "b5e9440282c039a178b72541a59571e80772db6e797082551c53a4965c851ba1"
+    }
+  ],
+  "configs": 78,
+  "bench": {
+    "exp008_cyc_both": [
+      {
+        "matches": 200,
+        "max_delta": 0
+      },
+      {
+        "matches": 200,
+        "max_delta": 0
+      }
+    ],
+    "frost_repro": [
+      {
+        "matches": 200,
+        "max_delta": 0
+      },
+      {
+        "matches": 200,
+        "max_delta": 0
+      }
+    ],
+    "insid3_orig": [
+      {
+        "matches": 200,
+        "max_delta": 0
+      },
+      {
+        "matches": 200,
+        "max_delta": 0
+      }
+    ],
+    "lin_cond": [
+      {
+        "matches": 199,
+        "max_delta": 1
+      },
+      {
+        "matches": 200,
+        "max_delta": 0
+      }
+    ],
+    "selected_cond": [
+      {
+        "matches": 200,
+        "max_delta": 0
+      },
+      {
+        "matches": 200,
+        "max_delta": 0
+      }
+    ],
+    "wtc_repro": [
+      {
+        "matches": 200,
+        "max_delta": 0
+      },
+      {
+        "matches": 200,
+        "max_delta": 0
+      }
+    ]
+  }
+}
