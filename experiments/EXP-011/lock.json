@@ -1,0 +1,22 @@
+{
+  "c": [
+    "wtc__soft_d10",
+    "bidir_w05_10__soft_d10",
+    "bidir_w05_5__soft_d10"
+  ],
+  "wtc": "wtc__soft_d10",
+  "bidir": "bidir_w05_10__soft_d10",
+  "best": "bidir_w05_10__soft_d10",
+  "all": {
+    "bidir_w05_10": "bidir_w05_10__soft_d10",
+    "bidir_w05_5": "bidir_w05_5__soft_d10",
+    "bidir_d10_5": "bidir_d10_5__soft_d10",
+    "wtc": "wtc__soft_d10",
+    "kde": "kde__soft_d10",
+    "bidir_d10_10": "bidir_d10_10__soft_d10",
+    "trans_w05": "trans_w05__soft_d10",
+    "lr05": "lr05__soft_d10",
+    "lr01": "lr01__soft_d10",
+    "trans_d10": "trans_d10__soft_d10"
+  }
+}
