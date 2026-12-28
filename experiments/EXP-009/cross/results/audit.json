@@ -1,0 +1,59 @@
+{
+  "sha256": "fd501f8e22541383bfbd98e0166362e4ec56035693925f7b1fccfa51000a2e05",
+  "groups": [
+    {
+      "data": "fss",
+      "fold": 0,
+      "pairs": 2400,
+      "classes": 240,
+      "queries": 2400,
+      "empty_gt": 0,
+      "degenerate_support": 0
+    },
+    {
+      "data": "paco",
+      "fold": 0,
+      "pairs": 2500,
+      "classes": 79,
+      "queries": 694,
+      "empty_gt": 1,
+      "degenerate_support": 0
+    },
+    {
+      "data": "paco",
+      "fold": 1,
+      "pairs": 2500,
+      "classes": 82,
+      "queries": 844,
+      "empty_gt": 0,
+      "degenerate_support": 0
+    },
+    {
+      "data": "paco",
+      "fold": 2,
+      "pairs": 2500,
+      "classes": 66,
+      "queries": 685,
+      "empty_gt": 0,
+      "degenerate_support": 0
+    },
+    {
+      "data": "paco",
+      "fold": 3,
+      "pairs": 2500,
+      "classes": 76,
+      "queries": 626,
+      "empty_gt": 0,
+      "degenerate_support": 0
+    },
+    {
+      "data": "pin",
+      "fold": 0,
+      "pairs": 14256,
+      "classes": 40,
+      "queries": 4589,
+      "empty_gt": 0,
+      "degenerate_support": 2
+    }
+  ]
+}
