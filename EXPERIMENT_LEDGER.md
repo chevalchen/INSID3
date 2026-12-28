@@ -11,3 +11,4 @@
 | EXP-007c | 已完成，Fold 0 (2500) + Fold 1 (959)，含官方 CRF | [方向二双折全量与官方 CRF 评测](experiments/EXP-007c/实验结果.md) · CRF 后方向二 Fold 0 达 **53.49%**（vs 原版 +7.66 / vs `EXP-005` +1.02），纯归纳版 `nocent_ww015_rel30` 双折均胜（Fold 0 **53.26%** / Fold 1 **55.75%** vs 原版 53.30% / `EXP-005` 50.86%）；对照同时挖出 Fold 1 放宽门槛可冲 **61.91%**，揭示大/小部件门槛反向矛盾 |
 | EXP-008 | 已完成，四折 8459 对，82 组 CRF 前与 16 组 CRF 后 | [循环验证](experiments/EXP-008/实验结果.md) · CRF 后四折均值 56.88%，静态循环 56.79%，固定 0.12 为 55.51% · [下一轮提案](experiments/EXP-008/下一轮实验思路.md) |
 | EXP-009 | 已完成，四折 8459 对，112 组 CRF 前、37 组 CRF 后 | [候选分歧验证与补全](experiments/EXP-009.md) · 预设重排 57.23%，前三并集 57.81%，两票补全 57.95%，探索最高 58.02% · [跨数据集 26,656 对](experiments/EXP-009/cross/实验结果.md) · 两票补全较 EXP-008 在 PACO-Part、PartImageNet、FSS-1000 分别变化 +0.53、+0.18、−0.06 点 |
+| EXP-010 | 方案已提交，待 Codex 跑全 4 折（8459 对，含 CRF & 耗时实测） | [单次前向的判别式支持核场与目标条件图传播](experiments/EXP-010.md) · 冻结 `EXP-008/009` 为强基线，在 PASCAL-Part 全 4 折同协议硬刚 INSID3、FROST、Where to Cut? 与 `EXP-008` |
