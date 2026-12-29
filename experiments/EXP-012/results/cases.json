@@ -1,0 +1,90 @@
+[
+  {
+    "fold": 0,
+    "index": 800,
+    "part": "horse+TORSO",
+    "query": "2008_002172",
+    "support": "2008_007319",
+    "wtc_repro": {
+      "iou": 27.61607441968859,
+      "fp_sibling": 2329,
+      "max_abs": 0
+    },
+    "bg-0-deb-kde-free": {
+      "iou": 38.79573030820346,
+      "fp_sibling": 5266,
+      "max_abs": 0
+    },
+    "ring-0-deb-kde-free": {
+      "iou": 40.372205126789844,
+      "fp_sibling": 5005,
+      "max_abs": 0
+    }
+  },
+  {
+    "fold": 1,
+    "index": 428,
+    "part": "bottle+BODY",
+    "query": "2009_005082",
+    "support": "2008_006144",
+    "wtc_repro": {
+      "iou": 91.11594260820911,
+      "fp_sibling": 0,
+      "max_abs": 0
+    },
+    "bg-0-deb-kde-free": {
+      "iou": 93.01163237025808,
+      "fp_sibling": 0,
+      "max_abs": 0
+    },
+    "ring-0-deb-kde-free": {
+      "iou": 96.446764619206,
+      "fp_sibling": 0,
+      "max_abs": 0
+    }
+  },
+  {
+    "fold": 2,
+    "index": 1734,
+    "part": "person+TORSO",
+    "query": "2009_002777",
+    "support": "2010_002725",
+    "wtc_repro": {
+      "iou": 31.359511806845315,
+      "fp_sibling": 500,
+      "max_abs": 0
+    },
+    "bg-0-deb-kde-free": {
+      "iou": 72.83501820042677,
+      "fp_sibling": 17687,
+      "max_abs": 0
+    },
+    "ring-0-deb-kde-free": {
+      "iou": 70.58680429680793,
+      "fp_sibling": 20333,
+      "max_abs": 0
+    }
+  },
+  {
+    "fold": 3,
+    "index": 802,
+    "part": "aeroplane+WHEEL",
+    "query": "2008_008765",
+    "support": "2008_008096",
+    "wtc_repro": {
+      "iou": 62.71399223921479,
+      "fp_sibling": 0,
+      "max_abs": 0
+    },
+    "bg-0-deb-kde-free": {
+      "iou": 24.183615590308726,
+      "fp_sibling": 5322,
+      "max_abs": 0
+    },
+    "ring-0-deb-kde-free": {
+      "iou": 29.226009232884785,
+      "fp_sibling": 5572,
+      "max_abs": 0
+    }
+  }
+]

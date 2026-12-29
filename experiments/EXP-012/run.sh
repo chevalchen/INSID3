@@ -31,5 +31,6 @@ export CUDA_VISIBLE_DEVICES=$g
 echo "Benchmark GPU $g"
 "$PY" -u bench_latency.py
 "$PY" analyze.py
+bash gate_check.sh
 "$PY" figures.py
 echo COMPLETE

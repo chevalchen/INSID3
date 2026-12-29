@@ -41,23 +41,26 @@ def pareto():
     ax.grid(alpha=.12);ax.set_title('PASCAL-Part   /   1-shot with CRF   •   8,459 pairs',loc='left',pad=14,weight='bold')
     save(fig,'pareto_4fold')
 def bars():
-    tags=['wtc_repro','kde_glas','x_kde','ring-0-deb-rw-pure','ring-0-deb-kde-pure',
-          'ring-0-deb-rw-blend','ring-0-deb-kde-blend',twin,best]
-    titles=['WTC','KDE + valley','KDE + Otsu','RW only','Query KDE only','RW blend','Query KDE blend','Matched no ring','Selected ring']
-    d={r['config']:r for r in table('oracle1d') if r['fold']=='fold_mean'}
-    fig,ax=plt.subplots(figsize=(9,5))
+    tags=['x_wtc','x_kde','ring-0-deb-rw-pure','ring-0-deb-kde-pure','bg-0-deb-kde-pure',
+          'ring-0-deb-kde-free','bg-0-deb-kde-free']
+    titles=['WTC field','Cross KDE','RW   /   ring','Query KDE   /   ring','Query KDE   /   no ring','Blend   /   ring','Blend   /   no ring']
+    d={(r['config'],r['gate']):r for r in table('matched_gate') if r['fold']=='fold_mean'}
+    fig,axes=plt.subplots(1,2,figsize=(10.8,4.4),sharey=True)
     y=np.arange(len(tags))
-    for i,k in enumerate(tags):
-        start,end=[float(d[k][a]) for a in ['cut','oracle']]
-        ax.plot([start,end],[i,i],color='#cfdae4',lw=3,zorder=1)
-        ax.text(start-.55,i,f'{start:.2f}',ha='right',va='center',fontsize=9,color='#047b70')
-        ax.text(end+.55,i,f'{end:.2f}',ha='left',va='center',fontsize=9,color='#4d6893')
-    for a,title,c in [('cut','Actual','#047b70'),('oracle','Best threshold','#4d6893')]:
-        ax.scatter([float(d[k][a]) for k in tags],y,label=title,c=c,s=60,zorder=2)
-    ax.set_yticks(y,titles);ax.invert_yaxis();ax.margins(x=.22,y=.09)
-    ax.set_xlabel('IoU on the 64 × 64 grid (%)    /    pair mean, then fold mean')
-    ax.grid(axis='x',alpha=.18);ax.legend(loc='lower right',bbox_to_anchor=(1,1),frameon=False,ncol=2)
-    ax.set_title('Cross-image vs query-domain fields',loc='left',weight='bold',pad=14)
+    for ax,gate,title in zip(axes,['common','free'],['Shared top-3 gate','No final gate']):
+        for i,k in enumerate(tags):
+            start,end=[float(d[k,gate][a]) for a in ['actual','oracle']]
+            ax.plot([start,end],[i,i],color='#cfdae4',lw=3,zorder=1)
+            ax.text(start-.65,i,f'{start:.2f}',ha='right',va='center',fontsize=9,color='#047b70')
+            ax.text(end+.65,i,f'{end:.2f}',ha='left',va='center',fontsize=9,color='#4d6893')
+        for a,label,c in [('actual','Actual','#047b70'),('oracle','Best threshold','#4d6893')]:
+            ax.scatter([float(d[k,gate][a]) for k in tags],y,label=label,c=c,s=50,zorder=2)
+        ax.set_yticks(y,titles);ax.set_xlim(47,75);ax.margins(y=.1)
+        ax.set_xlabel('64 × 64 patch IoU (%)');ax.grid(axis='x',alpha=.18)
+        ax.set_title(title,loc='left',weight='bold',pad=12)
+    axes[0].invert_yaxis()
+    axes[1].legend(loc='lower right',bbox_to_anchor=(1,1),frameon=False,ncol=2,fontsize=9)
+    fig.tight_layout()
     save(fig,'oracle_vs_cut')
 @torch.no_grad()
 def cases():

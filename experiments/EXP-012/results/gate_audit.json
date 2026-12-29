@@ -1,0 +1,30 @@
+[
+  {
+    "fold": 0,
+    "max_common_abs_pp": 0.0,
+    "gt_excluded_pct": 17.68016899482958,
+    "pairs_any_miss": 2344,
+    "pairs_all_missed": 32
+  },
+  {
+    "fold": 1,
+    "max_common_abs_pp": 0.0,
+    "gt_excluded_pct": 17.883419448827514,
+    "pairs_any_miss": 915,
+    "pairs_all_missed": 3
+  },
+  {
+    "fold": 2,
+    "max_common_abs_pp": 0.0,
+    "gt_excluded_pct": 20.17238089618756,
+    "pairs_any_miss": 2344,
+    "pairs_all_missed": 23
+  },
+  {
+    "fold": 3,
+    "max_common_abs_pp": 0.0,
+    "gt_excluded_pct": 14.569604652432279,
+    "pairs_any_miss": 2347,
+    "pairs_all_missed": 38
+  }
+]

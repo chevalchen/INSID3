@@ -1,0 +1,448 @@
+{
+  "pairs": 8459,
+  "queries": 3523,
+  "bootstrap": 1000,
+  "seed": 811,
+  "pre": 71,
+  "post": [
+    "x_kde",
+    "x_wtc",
+    "x_split",
+    "ring-0-deb-kde-free",
+    "bg-0-deb-kde-free",
+    "ring-0-raw-kde-free",
+    "bg-0-raw-kde-free",
+    "ring-0-deb-kde-pure",
+    "bg-0-deb-kde-pure",
+    "ring-0-deb-rw-pure",
+    "bg-0-deb-rw-pure",
+    "ring-1-deb-rw-blend",
+    "bg-1-deb-rw-blend",
+    "ring-0-deb-kde-blend",
+    "bg-0-deb-kde-blend",
+    "ring-1-deb-kde-pure",
+    "bg-1-deb-kde-pure"
+  ],
+  "winner": "ring-0-deb-kde-free",
+  "checks": [
+    {
+      "fold": 0,
+      "pairs": 2500,
+      "classes": 31,
+      "no_sibling": 5,
+      "degenerate": 2,
+      "repeat": {
+        "x_kde": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "x_wtc": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "x_split": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "ring-0-deb-kde-free": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "bg-0-deb-kde-free": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "ring-0-raw-kde-free": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "bg-0-raw-kde-free": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "ring-0-deb-kde-pure": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "bg-0-deb-kde-pure": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "ring-0-deb-rw-pure": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "bg-0-deb-rw-pure": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "ring-1-deb-rw-blend": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "bg-1-deb-rw-blend": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "ring-0-deb-kde-blend": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "bg-0-deb-kde-blend": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "ring-1-deb-kde-pure": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "bg-1-deb-kde-pure": {
+          "equal": 2500,
+          "max_abs": 0
+        }
+      },
+      "counts_sha256": "b943309452fc9cafe65127befb2d35177c6a7b05445b15cb7186100aee68389a",
+      "oracle_max_abs_pp": {
+        "x_wtc": 0.0,
+        "x_kde": 0.0
+      }
+    },
+    {
+      "fold": 1,
+      "pairs": 959,
+      "classes": 4,
+      "no_sibling": 492,
+      "degenerate": 0,
+      "repeat": {
+        "x_kde": {
+          "equal": 959,
+          "max_abs": 0
+        },
+        "x_wtc": {
+          "equal": 959,
+          "max_abs": 0
+        },
+        "x_split": {
+          "equal": 959,
+          "max_abs": 0
+        },
+        "ring-0-deb-kde-free": {
+          "equal": 959,
+          "max_abs": 0
+        },
+        "bg-0-deb-kde-free": {
+          "equal": 959,
+          "max_abs": 0
+        },
+        "ring-0-raw-kde-free": {
+          "equal": 959,
+          "max_abs": 0
+        },
+        "bg-0-raw-kde-free": {
+          "equal": 959,
+          "max_abs": 0
+        },
+        "ring-0-deb-kde-pure": {
+          "equal": 959,
+          "max_abs": 0
+        },
+        "bg-0-deb-kde-pure": {
+          "equal": 959,
+          "max_abs": 0
+        },
+        "ring-0-deb-rw-pure": {
+          "equal": 959,
+          "max_abs": 0
+        },
+        "bg-0-deb-rw-pure": {
+          "equal": 959,
+          "max_abs": 0
+        },
+        "ring-1-deb-rw-blend": {
+          "equal": 959,
+          "max_abs": 0
+        },
+        "bg-1-deb-rw-blend": {
+          "equal": 959,
+          "max_abs": 0
+        },
+        "ring-0-deb-kde-blend": {
+          "equal": 959,
+          "max_abs": 0
+        },
+        "bg-0-deb-kde-blend": {
+          "equal": 959,
+          "max_abs": 0
+        },
+        "ring-1-deb-kde-pure": {
+          "equal": 959,
+          "max_abs": 0
+        },
+        "bg-1-deb-kde-pure": {
+          "equal": 959,
+          "max_abs": 0
+        }
+      },
+      "counts_sha256": "9915e7f685ea4b701772135446a680be7c2ca0b2e61ead90c8250fd62a14816b",
+      "oracle_max_abs_pp": {
+        "x_wtc": 0.0,
+        "x_kde": 0.0
+      }
+    },
+    {
+      "fold": 2,
+      "pairs": 2500,
+      "classes": 5,
+      "no_sibling": 7,
+      "degenerate": 0,
+      "repeat": {
+        "x_kde": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "x_wtc": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "x_split": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "ring-0-deb-kde-free": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "bg-0-deb-kde-free": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "ring-0-raw-kde-free": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "bg-0-raw-kde-free": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "ring-0-deb-kde-pure": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "bg-0-deb-kde-pure": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "ring-0-deb-rw-pure": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "bg-0-deb-rw-pure": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "ring-1-deb-rw-blend": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "bg-1-deb-rw-blend": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "ring-0-deb-kde-blend": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "bg-0-deb-kde-blend": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "ring-1-deb-kde-pure": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "bg-1-deb-kde-pure": {
+          "equal": 2500,
+          "max_abs": 0
+        }
+      },
+      "counts_sha256": "1e8d91084d598ee91c3a7fc5b7b90447c2ad854d496308dc86594e2dc9ae6d0a",
+      "oracle_max_abs_pp": {
+        "x_wtc": 0.0,
+        "x_kde": 0.0
+      }
+    },
+    {
+      "fold": 3,
+      "pairs": 2500,
+      "classes": 16,
+      "no_sibling": 437,
+      "degenerate": 2,
+      "repeat": {
+        "x_kde": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "x_wtc": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "x_split": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "ring-0-deb-kde-free": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "bg-0-deb-kde-free": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "ring-0-raw-kde-free": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "bg-0-raw-kde-free": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "ring-0-deb-kde-pure": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "bg-0-deb-kde-pure": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "ring-0-deb-rw-pure": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "bg-0-deb-rw-pure": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "ring-1-deb-rw-blend": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "bg-1-deb-rw-blend": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "ring-0-deb-kde-blend": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "bg-0-deb-kde-blend": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "ring-1-deb-kde-pure": {
+          "equal": 2500,
+          "max_abs": 0
+        },
+        "bg-1-deb-kde-pure": {
+          "equal": 2500,
+          "max_abs": 0
+        }
+      },
+      "counts_sha256": "38c16564cb4975421b5e7f62359cb7588791063b0fb76bb707048277917a1392",
+      "oracle_max_abs_pp": {
+        "x_wtc": 0.0,
+        "x_kde": 0.0
+      }
+    }
+  ],
+  "branch_base": "b34bf74d6df8e64d8d7e9b90449b7b1b8767d336",
+  "basis_sha256": "700e7dee5ec00b454deb5878a679e7524edff168ebdc4cf1c327e2bae0130b71",
+  "timing": {
+    "bg-0-deb-kde-free": {
+      "pre": {
+        "equal": 200,
+        "max_abs": 0
+      },
+      "crf": {
+        "equal": 200,
+        "max_abs": 0
+      },
+      "skip_lt5ms": 0
+    },
+    "exp008_cyc_both": {
+      "pre": {
+        "equal": 200,
+        "max_abs": 0
+      },
+      "crf": {
+        "equal": 200,
+        "max_abs": 0
+      },
+      "skip_lt5ms": 2
+    },
+    "frost_repro": {
+      "pre": {
+        "equal": 200,
+        "max_abs": 0
+      },
+      "crf": {
+        "equal": 200,
+        "max_abs": 0
+      },
+      "skip_lt5ms": 2
+    },
+    "insid3_orig": {
+      "pre": {
+        "equal": 200,
+        "max_abs": 0
+      },
+      "crf": {
+        "equal": 200,
+        "max_abs": 0
+      },
+      "skip_lt5ms": 2
+    },
+    "ring-0-deb-kde-free": {
+      "pre": {
+        "equal": 200,
+        "max_abs": 0
+      },
+      "crf": {
+        "equal": 200,
+        "max_abs": 0
+      },
+      "skip_lt5ms": 0
+    },
+    "wtc_repro": {
+      "pre": {
+        "equal": 200,
+        "max_abs": 0
+      },
+      "crf": {
+        "equal": 200,
+        "max_abs": 0
+      },
+      "skip_lt5ms": 1
+    },
+    "x_kde": {
+      "pre": {
+        "equal": 200,
+        "max_abs": 0
+      },
+      "crf": {
+        "equal": 200,
+        "max_abs": 0
+      },
+      "skip_lt5ms": 1
+    }
+  },
+  "code_sha256": {
+    "scope.py": "fa707dac74ea19d522c49487db877044571f13347114812e2da06140fa32ecfa",
+    "siblings.py": "a7450f2b90b07e1b8308c2f87eaa5e095694b4e615c655f309793325b3a10591",
+    "run_exp012.py": "a064e6449d487d10afa5f288603754187f030cce97c0ce1fd1e5c5e3aa0ec83b",
+    "bench_latency.py": "81d0aa3d861b3d5bc3be172e8880ad56480be2a57d31f8ad75021f0f6eac6645",
+    "collect.py": "a233770326f56881cd96d50daa5eee114685f8dce310c0f9e49d191b65be6dad",
+    "analyze.py": "e7d4128425eb012940203498d7fbe874b11ae84b7faa0c2d1f69afc060f3021c",
+    "figures.py": "16e105770688a76fdc40dce8f75283772afa4e22f0633cc53c5b5ff74c4142f5",
+    "run.sh": "8d97203fa1ace189ecee108aa487ff62c5d35d7debb0b75a66b902e1072984b9"
+  }
+}
