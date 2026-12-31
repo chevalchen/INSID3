@@ -1,10 +1,11 @@
-"""Seven independent inferences, no shared feature or CRF cache during timing."""
+"""Independent inferences, no shared feature or CRF cache during timing."""
 import csv,subprocess,os,platform,time
 from controls import *
 from cycle import Cut,reference,glas,interp_mask
 BEST=Path('winner.txt').read_text().strip()
 family,step,gate=parse(BEST)
 TAGS=['wtc_repro','kde_glas','old','valley',key(family,step,'free'),'U'+BEST[1:],BEST]
+TAGS+=['fixedCM9','fixedUM9']
 
 def sync():
     torch.cuda.synchronize()
@@ -27,6 +28,11 @@ def timed(tag,model,crf,s,q,mask):
         elif tag=='old':pre=p.predict('bg-0-deb-kde-free')
         elif tag=='valley':
             u=valley(oldfield(p)[1]);pre=decode(u,torch.ones_like(u,dtype=torch.bool))[0]
+        elif tag.startswith('fixed'):
+            if tag.startswith('fixedC'):
+                b0=sync();_=p.beta;cal=(sync()-b0)/1e6
+            u=p.trace(tag[5:],4,oldfield(p)[1])[-1][0]
+            pre=decode(u,torch.ones_like(u,dtype=torch.bool))[0]
         else:
             f,t,g=parse(tag)
             if f[0]=='C':

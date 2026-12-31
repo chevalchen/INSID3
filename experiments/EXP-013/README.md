@@ -23,3 +23,16 @@
 - 64² Oracle 按每对同分不可分的上水平集求最优 IoU，再折内逐对平均、四折等权。表内过滤后的捕获率以对应未过滤标量场的上限作分母。组件过滤可改变候选集合，该比值不构成过滤后方法的数学上界。先验偏差以原版降采样 Query 面积为参照，按真值和 Support 分别分档。P/R 为像素微平均。
 - 多区域诊断取至少两个各占 ≥4 格的四连通 Query 真值块。CRF 后掩码按 16² 块过半下采样，覆盖某真值块至少一半即记为找回。此指标反映分离区域，不能替代真实实例 ID。标注不进入推理。
 - 相同查询图跨部件、跨折共用自助权重，按 3,523 个独立 ID 重采样 1,000 次，seed 811。配对区间是同四折探索性统计，未做择优或多重检验修正。测速在单卡每个方法独立计算，预热 10 对、轮换顺序测 F0 前 200 对。每对前后检查竞争，发生竞争则重测。计时包含特征、预测与 CRF，不含数据读取、解码及评估。
+
+## 2026-12-31　运行归档与补充复核
+
+[实验结果](实验结果.md) · [选定主方法](winner.txt) · [实际 CRF 名单](short.json) · [运行审计](results/audit.json)
+
+2 号机原目录为 `/data6/chensq/UFSAM2/insid3_round1/exp013_em_01`，流水线已 COMPLETE。保留原始两阶段逐对结果、8 个 fold 归档及 pipeline.log。不要在该目录重启 run.sh。权重为 `attribution_3bba82b_01/dinov3_vitl16_pretrain_lvd1689m-8aa4cbdd.pth`。提案提交 54f6c3c，锁定脚本 5cc2b4e。本目录同步的是服务器运行版本。第一阶段结束后 collect.py 将 fixedCM9、fixedUM9 追加到 CRF 名单，测速、分析和绘图同步扩展。保留锁定主方法 CB9_2_core。
+
+在上述同级新目录复现实验时，按前文运行 run.sh，再执行下面的补充复核。仅复核归档时可在含原始 fold 文件、winner.txt、short.json、results 的副本上执行以下命令，选择空闲 GPU。脚本从两阶段归档独立重算本轮方法间已列的 CRF 配对区间、组件诊断及测速汇总，GPU 仅重绘四例。输出 [复核记录](results/recheck.json) 和 [四例对比图](figures/fixed_cases.png)。记录中 core_minus_reference_pp 各数组依次为差值、95% 下界、上界。
+
+```bash
+source <(grep '^export PY=' run.sh)
+CUDA_VISIBLE_DEVICES=0 "$PY" recheck.py
+```

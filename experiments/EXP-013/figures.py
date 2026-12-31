@@ -18,8 +18,8 @@ def save(fig,key):
     plt.close(fig)
 C={r['config']:float(r['C']) for r in table('summary_4fold')}
 def pareto():
-    tags=['wtc_repro','kde_glas','old','valley',free,'U'+best[1:],best]
-    names=['WTC','Cross KDE + valley','EXP-012','Dual + valley','No gate','Unit slope','EXP-013']
+    tags=['wtc_repro','kde_glas','old','valley',free,'U'+best[1:],best,'fixedCM9','fixedUM9']
+    names=['WTC','KDE + valley','EXP-012','Dual + valley','No gate','Unit slope','EXP-013','Fixed C','Fixed U']
     speed={r['tag']:float(r['total_ms']) for r in table('latency')}
     fig,(ax,notes)=plt.subplots(1,2,figsize=(10,4.5),gridspec_kw={'width_ratios':[1.6,1]})
     pts=sorted((speed[k],C[k+'__crf'],i) for i,k in enumerate(tags))
@@ -31,9 +31,9 @@ def pareto():
     notes.axis('off')
     notes.text(.04,.95,'Method',weight='bold');notes.text(.74,.95,'mIoU',ha='right',weight='bold');notes.text(.98,.95,'ms',ha='right',weight='bold')
     for j,(x,y,i) in enumerate(sorted(pts,key=lambda p:-p[1])):
-        col=['#4b6482','#87539d','#c76c27','#a44f4f','#3d8bb3','#94a144','#00776c'][i]
+        col=['#4b6482','#87539d','#c76c27','#a44f4f','#3d8bb3','#94a144','#00776c','#2a5395','#99692b'][i]
         ax.scatter(x,y,s=120,c=col,edgecolors='white',zorder=4)
-        h=.83-.112*j
+        h=.85-.097*j
         notes.scatter(.03,h,s=70,c=col)
         notes.text(.10,h,names[i],va='center');notes.text(.74,h,f'{y:.2f}',ha='right',va='center',weight='bold')
         notes.text(.98,h,f'{x:.1f}',va='center',ha='right')

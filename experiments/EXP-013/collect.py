@@ -16,6 +16,8 @@ def select(order):
     tags.extend(['U'+f[1:]+'_'+t+'_'+r for r in ['free',g]])
     tags.append(next(k for k in pool if k.startswith('U')))
     tags.append(next(k for k in pool if k.startswith('C') and k[1]!=f[1]))
+    # Additional diagnostic after seeing phase 1. Do not reselect the primary.
+    tags.extend(['fixedCM9','fixedUM9'])
     Path('winner.txt').write_text(best+'\n')
     Path('short.json').write_text(json.dumps(list(dict.fromkeys(tags)),indent=2)+'\n')
     print('locked',best,Path('short.json').read_text().replace('\n',''))

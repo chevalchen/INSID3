@@ -83,7 +83,7 @@ for j,key in enumerate(names):
     tag,stage=key.split('__')
     refs=['wtc_repro','kde_glas','exp008_cyc_both','exp009_add2','old','valley','valley_shift']
     if tag in short:
-        refs+=['U'+best[1:],family+'_'+step+'_free',family+'_'+step+'_pix','fixed'+family,best]
+        refs+=['U'+best[1:],family+'_'+step+'_free',family+'_'+step+'_pix','fixed'+family,best,'fixedCM9','fixedUM9']
     for ref in refs:
         base=ref+'__'+stage;v=b[:,j]-b[:,names.index(base)]
         contrasts.append(dict(config=key,reference=base,delta=v[0],**ci(v)))
@@ -114,7 +114,7 @@ audit=dict(pairs=len(x),queries=len(univ),bootstrap=1000,seed=811,pre=len(tags),
     branch_base='54f6c3c110854615d133578d1ca6dd233156fc02',basis_sha256='700e7dee5ec00b454deb5878a679e7524edff168ebdc4cf1c327e2bae0130b71')
 if (res/'latency.csv').exists():
     speed=table('latency_pairs')
-    assert len(speed)==200*len(table('latency'))==1400
+    assert len(speed)==200*len(table('latency'))==1800
     audit['timing']={}
     for tag in sorted({s['tag'] for s in speed}):
         data=[s for s in speed if s['tag']==tag]
