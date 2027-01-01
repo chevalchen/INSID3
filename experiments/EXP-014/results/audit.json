@@ -1,0 +1,69 @@
+{
+  "queries": 3523,
+  "seed": 811,
+  "repeats": 1000,
+  "short": [
+    "base",
+    "plus25",
+    "iou",
+    "evidence",
+    "joint",
+    "plus50"
+  ],
+  "checks": [
+    {
+      "fold": 0,
+      "n": 2500,
+      "base_post_max": 0,
+      "base_post_diff": 0
+    },
+    {
+      "fold": 1,
+      "n": 959,
+      "base_post_max": 0,
+      "base_post_diff": 0
+    },
+    {
+      "fold": 2,
+      "n": 2500,
+      "base_post_max": 0,
+      "base_post_diff": 0
+    },
+    {
+      "fold": 3,
+      "n": 2500,
+      "base_post_max": 0,
+      "base_post_diff": 0
+    }
+  ],
+  "timing": {
+    "base": {
+      "max_abs": 0,
+      "diff": 0
+    },
+    "joint": {
+      "max_abs": 0,
+      "diff": 0
+    },
+    "iou": {
+      "max_abs": 0,
+      "diff": 0
+    },
+    "plus25": {
+      "max_abs": 0,
+      "diff": 0
+    }
+  },
+  "sha256": {
+    "exp014_iou_01/probe.py": "e19a569936530de4c9b251e09a37652e80bab0e400ba2c120391aa67f617f26d",
+    "exp014_iou_01/plot14.py": "c1946a550dcbd7396d12b15b6875bcdad8e56302e9230eb70fcebb5db2d113b9",
+    "exp014_iou_01/bench.py": "3123a724a9a058b38c6c17822d467212fa36ef34d2d412d6653a44ba753c662e",
+    "exp014_iou_01/analyze14.py": "7d0b34e59df13415306f838949da38be4b708d7c09635a985229ca42cfb431f6",
+    "exp014_iou_01/run14.py": "b14b7fc4d4c5b32f0d866c68572cc440223248b9e372079c9169bdcb2dd7c9ba",
+    "exp014_iou_01/verify14.py": "fd713575eee812df9583cfcd16709fa1a5b8e53b8d6ab49d5e856e2f1af02a0a",
+    "exp014_iou_01/merge.py": "3c11c97c7da681209ecd9b671a3a4c65c29185fedd0de3c9d9d62b8785c0e403",
+    "exp014_iou_01/run.sh": "2705228be161c8bde92f42a336ad8a2afc1cf1ad92ce6cf567624143fbabb124",
+    "exp013_em_01/prior.py": "1934ba3ea20dd597ff779b79923256a7dc02fb23c63ff160d03c73ea9cc2442d",
+    "exp013_em_01/controls.py": "09b590e4598d6844cfac516eba6e80de113b68e6ed391a3e8fdcc5185c6dde93"
+  }
+}

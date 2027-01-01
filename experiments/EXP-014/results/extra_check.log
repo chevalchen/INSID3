@@ -1,0 +1,41 @@
+CRF solver: fw
+x0_weight: 0.0
+FrankWolfeParams:
+	 scheme:	 fixed
+	 stepsize:	 1.0 (for the 'fixed' scheme)
+	 regularizer:	 l2
+	 lambda_:	 1.0
+	 lambda_learnable:	 False
+	 x0_weight:	 0.0
+	 x0_weight_learnable:	 False
+Non-trainable lambda for Frank-Wolfe: 1.0
+Non-trainable x0_weight for Frank-Wolfe: 0.0
+Potts: remove random weights.
+Add 3.0 to spatial_weight diagonal
+Add 20.0 to bilateral_weight diagonal
+Add -1.0 to compatibility diagonal
+-10
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+100
+110
+120
+130
+140
+150
+160
+170
+180
+190
+base max_abs 0 different 0
+evidence max_abs 0 different 0
+plus50 max_abs 0 different 0
+BENCH_DONE
